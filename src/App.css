@@ -1,0 +1,76 @@
+.app {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  padding: 16px;
+  color: #e0e0e0;
+  background: #1a1a2e;
+  min-height: 100vh;
+}
+
+.board {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.cell {
+  aspect-ratio: 1; /* chaque case reste carrée */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(14px, 5vw, 26px);
+  font-weight: bold;
+  background: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 4px;
+  cursor: pointer;
+  -webkit-user-select: none; /* Safari macOS + iOS */
+  user-select: none; /* tous les autres */
+  touch-action: manipulation;
+  -webkit-touch-callout: none; /* pas de menu iOS à l'appui long */
+}
+
+.cell.revealed {
+  background: #0f3460;
+  border-color: #16213e;
+}
+
+.message {
+  font-size: 18px;
+  font-weight: bold;
+}
+.message.lost {
+  color: #f87171;
+}
+.message.won {
+  color: #4ade80;
+}
+
+.new-game {
+  margin: 12px 0 16px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #e0e0e0;
+  background: #0f3460;
+  border: 2px solid #16213e;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.new-game:active {
+  transform: scale(0.97);
+}
+
+/* Le virus qui a explosé ressort en rouge */
+.cell.virus {
+  background: #b91c1c;
+  border-color: #7f1d1d;
+}
+
+.counter {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin: 4px 0 12px;
+}
