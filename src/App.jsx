@@ -80,7 +80,7 @@ function App() {
 
   return (
     <div className="app">
-      <h1>🛡️ LocalHostile</h1>
+      <h1>🛡️ Quarantix</h1>
 
       <p className="counter">🦠 Virus restants : {virusesLeft}</p>
 
