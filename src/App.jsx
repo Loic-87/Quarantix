@@ -121,6 +121,8 @@ function App() {
           )),
         )}
       </div>
+
+      <p className="copyright">© 2026 Quarantix — Tous droits réservés</p>
     </div>
   );
 }
